@@ -16,6 +16,7 @@ Just add `v-popupable` to any image!
 * Gallery groups with swipe, scroll, keyboard, and button navigation
 * Supports images, videos, and live-mirrored canvases
 * Thumbnail strip and image counter
+* Compare two images with a draggable slider
 * Pinch-to-zoom on touch, with optional click/tap-to-zoom support
 * Checkerboard background for transparent images
 * Rich popup content from a slot, which stays reactive and keeps its listeners
@@ -158,6 +159,7 @@ These are props on `<Popupable>`, and keys of the `v-popupable` and `v-popupable
 | Option | Description |
 |---|---|
 | `src` | A different image to display when the popup is open, eg a higher resolution version. |
+| `compare` | An image to compare this one with, using a draggable slider. See [Image comparison](#image-comparison). |
 | `title` | Title text shown alongside the image. |
 | `description` | Description text shown alongside the image. |
 | `content` | An element to copy as the popup content: an id, a CSS selector, or `next`/`prev` for the next/previous sibling. See [Custom content](#custom-content). |
@@ -188,6 +190,16 @@ Any element can be made openable. Use `src` to specify the image to display:
 ```vue
 <div style="background-image: url(photo.jpg)" v-popupable="{ src: 'photo.jpg' }"></div>
 ```
+
+### Image comparison
+
+`compare` shows another image on the left of a draggable handle, with the main one on the right:
+
+```vue
+<img src="after.jpg" v-popupable="{ compare: 'before.jpg' }">
+```
+
+It works with zoom and in galleries, and has no effect on videos.
 
 ### Videos
 

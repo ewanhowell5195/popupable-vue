@@ -2,7 +2,7 @@ import { Comment, Fragment, Teleport, Text, cloneVNode, h, mergeProps } from "vu
 import "popupable/styles.css"
 import "popupable"
 
-const OPTIONS = ["src", "title", "description", "content", "fixedContentHeight", "transparent", "maintainAspect", "noUpscale", "zoomable", "anim", "group", "looping", "counter", "thumbnails", "thumb", "order", "type", "poster", "attr"]
+const OPTIONS = ["src", "compare", "title", "description", "content", "fixedContentHeight", "transparent", "maintainAspect", "noUpscale", "zoomable", "anim", "group", "looping", "counter", "thumbnails", "thumb", "order", "type", "poster", "attr"]
 
 let nextId = 0
 const groupNames = new WeakMap()
@@ -92,6 +92,7 @@ export default {
   inheritAttrs: false,
   props: {
     src: text,
+    compare: text,
     title: text,
     description: text,
     content: text,

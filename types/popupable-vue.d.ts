@@ -13,6 +13,7 @@ export type PopupableOrderItem = "counter" | "image" | "content" | "thumbnails"
 
 export interface PopupableGroupOptions {
   src?: string | false
+  compare?: string | false
   title?: string | number | false
   description?: string | number | false
   content?: string | false

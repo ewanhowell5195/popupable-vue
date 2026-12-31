@@ -29,7 +29,7 @@
     "build": "node build.js"
   },
   "dependencies": {
-    "popupable": "^1.11.1"
+    "popupable": "^1.12.0"
   },
   "peerDependencies": {
     "vue": "^3.4.0"
